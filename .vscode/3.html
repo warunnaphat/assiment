@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>หน้าประวัติส่วนตัว</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+    h1 {
+      color: #2c3e50;
+      text-align: center;
+    }
+    table {
+      width: 60%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background: white;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #e0e0e0;
+    }
+    form {
+      width: 60%;
+      margin: 20px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    label {
+      display: inline-block;
+      width: 100px;
+      margin-top: 10px;
+    }
+    input, select {
+      padding: 5px;
+      margin-top: 10px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background-color: #2ecc71;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #27ae60;
+    }
+  </style>
+</head>
+<body>
+  <h1>ประวัติส่วนตัว</h1>
+
+  <!-- 🔹 ตารางแสดงข้อมูล -->
+  <table>
+    <tr>
+      <th>หัวข้อ</th>
+      <th>รายละเอียด</th>
+    </tr>
+    <tr>
+      <td>ชื่อ-สกุล</td>
+      <td>วรัณณภัทร อินสุวรรณ</td>
+    </tr>
+    <tr>
+      <td>อีเมล</td>
+      <td><a href="mailto:example@email.com">example@email.com</a></td>
+    </tr>
+    <tr>
+      <td>เว็บไซต์</td>
+      <td><a href="https://www.example.com" target="_blank">เยี่ยมชมเว็บไซต์</a></td>
+    </tr>
+  </table>
+
+  <!-- 🔹 ฟอร์มกรอกข้อมูล -->
+  <form>
+    <h3>กรอกข้อมูลเพิ่มเติม</h3>
+
+    <!-- Input -->
+    <label>ชื่อเล่น:</label>
+    <input type="text" name="nickname" placeholder="กรอกชื่อเล่น"><br>
+
+    <label>อีเมล:</label>
+    <input type="email" name="email" placeholder="your@email.com"><br>
+
+    <!-- Radio -->
+    <label>เพศ:</label>
+    <input type="radio" name="gender" value="ชาย"> ชาย
+    <input type="radio" name="gender" value="หญิง"> หญิง
+    <input type="radio" name="gender" value="อื่น ๆ"> อื่น ๆ
+    <br>
+
+    <!-- Checkbox -->
+    <label>งานอดิเรก:</label><br>
+    <input type="checkbox" name="hobby" value="อ่านหนังสือ"> อ่านหนังสือ
+    <input type="checkbox" name="hobby" value="ฟังเพลง"> ฟังเพลง
+    <input type="checkbox" name="hobby" value="เล่นกีฬา"> เล่นกีฬา
+    <br>
+
+    <!-- Dropdown -->
+    <label>จังหวัด:</label>
+    <select name="province">
+      <option value="">-- กรุณาเลือกจังหวัด --</option>
+      <option value="bangkok">กรุงเทพมหานคร</option>
+      <option value="chiangmai">เชียงใหม่</option>
+      <option value="chonburi">ชลบุรี</option>
+      <option value="phuket">ภูเก็ต</option>
+    </select>
+    <br>
+
+    <!-- Input button -->
+    <input type="button" value="แสดงข้อความ" onclick="alert('สวัสดีจากหน้าโปรไฟล์!')"><br>
+
+    <!-- Submit -->
+    <button type="submit">ส่งข้อมูล</button>
+  </form>
+</body>
+</html>

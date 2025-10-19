@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+  <title>ราคาทองวันนี้</title>
+  <style>
+    body {
+      font-family: 'Sarabun', Tahoma, sans-serif;
+      margin: 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 20px;
+      background: #fff;
+      border: 1px solid #fff;
+    }th {
+      padding: 6px 10px;
+      text-align: center;
+      border: 1px solid #fff;
+    }
+    .header-row-1 th {
+      background-color: #DEB82D;
+    }
+    .header-row-2 th {
+      background-color: #eed77b;
+    }
+    .header-row-2 th.header-main {
+      background-color: 	 #f2e2a2; 
+    }
+
+
+    th, td {
+      padding: 6px 10px;
+      text-align: center;
+      border: 1px solid #fff;
+    }
+   
+    th:empty {
+      background: #fff;
+    }
+    tr:nth-child(odd) {
+      background-color: 	 #f7edc8; 
+    }
+    tr:nth-child(even) {
+      background-color: #faf2da; 
+    }
+    .sub-header th {
+      background: #ffd699;
+    }
+    .green {
+      color: green;
+      font-weight: bold;
+    }
+    .red {
+      color: red;
+      font-weight: bold;
+    }
+    .section-title {
+      background: #DEB82D;
+      padding: 8px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <tr class="header-row-1">
+      <th></th>
+      <th></th>
+      <th colspan="2">ทองคำแท่ง</th>
+      <th colspan="2">ทองรูปพรรณ</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+    <tr class="header-row-2">
+      <th>วัน/เวลา</th>
+      <th>ครั้ง</th>
+      <th>รับซื้อ(บาท)</th>
+      <th>ขายออก(บาท)</th>
+      <th>รับซื้อ(บาท)</th>
+      <th>ขายออก(บาท)</th>
+      <th>Gold spot</th>
+      <th>ค่าเงินบาท</th>
+      <th>ขึ้น/ลง</th>
+    </tr>
+
+    <tr>
+      <td class="red">16/09/2568 10:33</td>
+      <td class="red">2</td>
+      <td class="red">55,200.00</td>
+      <td class="red">55,300.00</td>
+      <td class="red">54,090.88</td>
+      <td class="red">56,100.00</td>
+      <td class="red">3,683.00</td>
+      <td class="red">31.73</td>
+      <td class="red">▼ 50</td>
+    </tr>
+    <tr>
+      <td class="green">16/09/2568 09:05</td>
+      <td class="green">1</td>
+      <td class="green">55,250.00</td>
+      <td class="green">55,350.00</td>
+      <td class="green">54,151.52</td>
+      <td class="green">56,150.00</td>
+      <td class="green">3,680.00</td>
+      <td class="green">31.79</td>
+      <td class="green">▲ 450</td>
+    </tr>
+  </table>
+
+  <div class="section-title" >ราคาทองทุกชนิดตามประกาศสมาคมค้าทองคำ ประจำวันที่ 16 กันยายน 2568</div>
+
+  <table>
+    <tr class="header-row-2">
+      <th class="header-main ">ชนิดความบริสุทธิ์ของทอง</th>
+      <th>ราคาขาย/บาท</th>
+      <th>ราคารับซื้อ/บาท</th>
+      <th>ราคารับซื้อ/กรัม</th>
+    </tr>
+    <tr>
+      <td>ทองคำแท่ง 96.5%</td>
+      <td>55,300.00</td>
+      <td>55,200.00</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>ทองรูปพรรณ 96.5%</td>
+      <td>56,100.00</td>
+      <td>54,090.88</td>
+      <td>3,568.00</td>
+    </tr>
+    <tr>
+      <td>ทองรูปพรรณ 99.99%</td>
+      <td>n/a</td>
+      <td>56,052.74</td>
+      <td>3,697.41</td>
+    </tr>
+    <tr>
+      <td>ทองรูปพรรณ 90%</td>
+      <td>n/a</td>
+      <td>48,681.79</td>
+      <td>3,212.01</td>
+    </tr>
+    <tr>
+      <td>ทองรูปพรรณ 80%</td>
+      <td>n/a</td>
+      <td>43,627.00</td>
+      <td>2,875.40</td>
+    </tr>
+    <tr>
+      <td>ทองรูปพรรณ 50%</td>
+      <td>n/a</td>
+      <td>24,330.27</td>
+      <td>1,605.60</td>
+    </tr>
+    <tr>
+      <td>ทองรูปพรรณ 40%</td>
+      <td>n/a</td>
+      <td>18,931.81</td>
+      <td>1,248.80</td>
+    </tr>
+  </table>
+</body>
+</html>
